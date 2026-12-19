@@ -1,0 +1,23 @@
+{
+ "name": "PenguinMod",
+ "short_name": "PenguinMod",
+ "description": "PenguinMod for iPad, with saving built in",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#1e1e26",
+ "theme_color": "#00c3ff",
+ "icons": [
+  {
+   "src": "images/192.png",
+   "type": "image/png",
+   "sizes": "192x192"
+  },
+  {
+   "src": "images/512.png",
+   "type": "image/png",
+   "sizes": "512x512"
+  }
+ ]
+}
