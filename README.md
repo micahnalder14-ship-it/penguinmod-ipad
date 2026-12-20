@@ -5,7 +5,7 @@ A Home Screen app version of [PenguinMod](https://penguinmod.com) for iPad.
 - Saves by itself every 2 minutes, and whenever you switch apps or close it
 - Opens your last project, with My Projects and older versions
 - Works offline once it has been opened
-- Built-in addons: **RPG Kit** (walking with animations, walls, text boxes, choices, touch buttons) and **Easy 3D**
+- Built-in addons: **RPG Kit** (walking with animations, barriers you draw on the map, text boxes, choices, touch buttons) and **Easy 3D**
 
 To install: open the GitHub Pages link in Safari, tap Share, then Add to Home Screen.
 
